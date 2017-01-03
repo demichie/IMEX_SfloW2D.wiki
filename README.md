@@ -73,7 +73,7 @@ constant throughout the depth of the fluid. Vertically integrating
 allows the vertical velocity to be removed from the equations. The
 shallow water equations are thus derived.
 
-The variables describing the state of the system are <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/8200aef2a405817b16b0b606eda48c51.svg?invert_in_darkmode" align=middle width=55.158675pt height=23.88969pt/>, which
+The variables describing the state of the system are <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/8200aef2a405817b16b0b606eda48c51.svg?invert_in_darkmode" align=middle width=55.158675pt height=23.88969pt/>, which
 are the height, the depth-averaged velocity along the <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/332cc365a4987aacce0ead01b8bdcc0b.svg?invert_in_darkmode" align=middle width=9.717345pt height=13.38744pt/> axis and the
 depth-averaged velocity along the <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/deceeaf6940a8c7a5a02373728002b0f.svg?invert_in_darkmode" align=middle width=8.971545pt height=13.38744pt/> axis. In order to take into
 account the presence of a topography we introduce the conservative
