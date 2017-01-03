@@ -1,4 +1,4 @@
-Mattia de’ Michieli Vitturi <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/cdcac8939f3840cd8cddf40059a4cf58.svg?invert_in_darkmode" align=middle width=7.057512pt height=21.87075pt/>, Giacomo Lari <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/IMEX_SfloW2D.wiki/master/svgs/bda93e7eec1ea3bd03d7177c5b991481.svg?invert_in_darkmode" align=middle width=7.057512pt height=21.87075pt/>
+Mattia de’ Michieli Vitturi <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/cdcac8939f3840cd8cddf40059a4cf58.svg?invert_in_darkmode" align=middle width=7.057512pt height=21.87075pt/>, Giacomo Lari <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/bda93e7eec1ea3bd03d7177c5b991481.svg?invert_in_darkmode" align=middle width=7.057512pt height=21.87075pt/>
 
 \
 
