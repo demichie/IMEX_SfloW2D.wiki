@@ -1,1 +1,1 @@
-IMEX_SfloW2D: volcanic granular flow shallow water model
+_IMEX_SfloW2D (developed by M. de' Michieli Vitturi & G. Lari)_
