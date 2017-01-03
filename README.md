@@ -17,7 +17,7 @@ One of the reasons we wrote such a software is the possibility to have
 an open source code that can be freely downloaded by the users, which
 can simply use it without any intervention on the code or they can
 modify and widen their own version. *IMEX\_SfloW2D* is written in
-<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/1c310703be3f1def2219e68043e22248.svg?invert_in_darkmode" align=middle width=77.820765pt height=21.69783pt/>, which has the advantage to have a simple syntax and to be
+<img src="https://raw.githubusercontent.com/wiki/demichie/IMEX_SfloW2D/svgs/cdcac8939f3840cd8cddf40059a4cf58.svg?invert_in_darkmode" align=middle width=77.820765pt height=21.69783pt/>, which has the advantage to have a simple syntax and to be
 well known into the scientific community.
 
 The model is discretized in time with an explicit-implicit Runge-Kutta
