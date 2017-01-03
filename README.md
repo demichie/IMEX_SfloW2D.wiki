@@ -74,21 +74,21 @@ allows the vertical velocity to be removed from the equations. The
 shallow water equations are thus derived.
 
 The variables describing the state of the system are <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/8200aef2a405817b16b0b606eda48c51.svg?invert_in_darkmode" align=middle width=55.158675pt height=23.88969pt/>, which
-are the height, the depth-averaged velocity along the <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/332cc365a4987aacce0ead01b8bdcc0b.svg?invert_in_darkmode" align=middle width=9.717345pt height=13.38744pt/> axis and the
-depth-averaged velocity along the <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/deceeaf6940a8c7a5a02373728002b0f.svg?invert_in_darkmode" align=middle width=8.971545pt height=13.38744pt/> axis. In order to take into
+are the height, the depth-averaged velocity along the <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/332cc365a4987aacce0ead01b8bdcc0b.svg?invert_in_darkmode" align=middle width=9.717345pt height=13.38744pt/> axis and the
+depth-averaged velocity along the <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/deceeaf6940a8c7a5a02373728002b0f.svg?invert_in_darkmode" align=middle width=8.971545pt height=13.38744pt/> axis. In order to take into
 account the presence of a topography we introduce the conservative
-variable <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/c41c9e0ca0986afe6f61da7f8bfd4e53.svg?invert_in_darkmode" align=middle width=77.30646pt height=22.06347pt/> and we denote <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/0d54e3c166c40caf4ab1ab495d5933e2.svg?invert_in_darkmode" align=middle width=57.8985pt height=23.88969pt/> as first set of physical
+variable <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/c41c9e0ca0986afe6f61da7f8bfd4e53.svg?invert_in_darkmode" align=middle width=77.30646pt height=22.06347pt/> and we denote <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/0d54e3c166c40caf4ab1ab495d5933e2.svg?invert_in_darkmode" align=middle width=57.8985pt height=23.88969pt/> as first set of physical
 variables. If we want that the numerical scheme verifies the
 conservation laws, we have to express the equations in the conservative
-variables set <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/938b42773a9f2ec8a9f7b9195e75da6a.svg?invert_in_darkmode" align=middle width=113.301705pt height=23.88969pt/>.
+variables set <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/938b42773a9f2ec8a9f7b9195e75da6a.svg?invert_in_darkmode" align=middle width=113.301705pt height=23.88969pt/>.
 
 With these choice for the variables the shallow-water conservation
-equations (without friction) write as: <p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/7e7e648700bd881c87e875c3eb0454fa.svg?invert_in_darkmode" align=middle width=217.85445pt height=17.03196pt/></p>
+equations (without friction) write as: <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/7e7e648700bd881c87e875c3eb0454fa.svg?invert_in_darkmode" align=middle width=217.85445pt height=17.03196pt/></p>
 where the subscript denotes the partial derivative with respect to the
-corresponding variable, and the terms <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/1cb505b2731cf6950498bd5faee25f4f.svg?invert_in_darkmode" align=middle width=12.21726pt height=21.78924pt/>, <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/ae44fa1818647ed39ba79b316ce5dd87.svg?invert_in_darkmode" align=middle width=15.18528pt height=21.78924pt/> and
-<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/4870d18d47ab6d0e32510c4b1ccf4927.svg?invert_in_darkmode" align=middle width=10.824495pt height=21.78924pt/> are defined by <p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/7bbc091cb859baf7cc403274b3f3c0b7.svg?invert_in_darkmode" align=middle width=240.14925pt height=58.142865pt/></p> The terms on the left-hand side of the shallow-water
+corresponding variable, and the terms <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/1cb505b2731cf6950498bd5faee25f4f.svg?invert_in_darkmode" align=middle width=12.21726pt height=21.78924pt/>, <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/ae44fa1818647ed39ba79b316ce5dd87.svg?invert_in_darkmode" align=middle width=15.18528pt height=21.78924pt/> and
+<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/4870d18d47ab6d0e32510c4b1ccf4927.svg?invert_in_darkmode" align=middle width=10.824495pt height=21.78924pt/> are defined by <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/7bbc091cb859baf7cc403274b3f3c0b7.svg?invert_in_darkmode" align=middle width=240.14925pt height=58.142865pt/></p> The terms on the left-hand side of the shallow-water
 equation represent an hyperbolic system of equations and are solved with
-a finite volume central scheme, while the term <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/6069d57ef7ef1715ba2471b7c637cb2d.svg?invert_in_darkmode" align=middle width=10.824495pt height=21.78924pt/> is treated in
+a finite volume central scheme, while the term <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/6069d57ef7ef1715ba2471b7c637cb2d.svg?invert_in_darkmode" align=middle width=10.824495pt height=21.78924pt/> is treated in
 the solution scheme as a source term. It is important to note that in
 the numerical integration the first part will be solved explicitly,
 while it is possible to integrate the source term both implicitly or
@@ -97,7 +97,7 @@ explicitly.
 In literature it is possible to find different versions of the terms
 apearing in Eq.  ; here we consider a version of the equations as
 presented in @fis. In @kep there is a small simplification for the
-components of <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/4f66b30a1121cb7479eee39a8ff47a1a.svg?invert_in_darkmode" align=middle width=10.03695pt height=13.84416pt/>; the reader can compare the equations in the
+components of <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/4f66b30a1121cb7479eee39a8ff47a1a.svg?invert_in_darkmode" align=middle width=10.03695pt height=13.84416pt/>; the reader can compare the equations in the
 two papers.
 
 Voellmy-Salm rheology
@@ -115,15 +115,15 @@ bottom, and a velocity dependent “viscous” or “turbulent” friction term.
 
 The terms we consider comprehend different effects (also those due to
 the terrain curvature) and they appear only in the momentum equations
-(see for example @fis and Titan2d user guide @tit) <p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/bed584e1c1eb190e0deb4e939d99239d.svg?invert_in_darkmode" align=middle width=417.68595pt height=74.95884pt/></p>
-The parameters <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/07617f9d8fe48b4a7b3f523d6730eef0.svg?invert_in_darkmode" align=middle width=10.227195pt height=13.38744pt/> and <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/85e60dfc14844168fd12baa5bfd2517d.svg?invert_in_darkmode" align=middle width=8.2704105pt height=22.06347pt/> depend on the fluid and the terrain, then
+(see for example @fis and Titan2d user guide @tit) <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/bed584e1c1eb190e0deb4e939d99239d.svg?invert_in_darkmode" align=middle width=417.68595pt height=74.95884pt/></p>
+The parameters <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/07617f9d8fe48b4a7b3f523d6730eef0.svg?invert_in_darkmode" align=middle width=10.227195pt height=13.38744pt/> and <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/85e60dfc14844168fd12baa5bfd2517d.svg?invert_in_darkmode" align=middle width=8.2704105pt height=22.06347pt/> depend on the fluid and the terrain, then
 their values are different from one scenario to another. Generally they
 are empirical parameters that must be calibrated from the observations
-(for example the runout of the avalanche). The parameter <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/07617f9d8fe48b4a7b3f523d6730eef0.svg?invert_in_darkmode" align=middle width=10.227195pt height=13.38744pt/> describes
-the dry Coulomb friction, while <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/85e60dfc14844168fd12baa5bfd2517d.svg?invert_in_darkmode" align=middle width=8.2704105pt height=22.06347pt/> is the viscous resistance
+(for example the runout of the avalanche). The parameter <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/07617f9d8fe48b4a7b3f523d6730eef0.svg?invert_in_darkmode" align=middle width=10.227195pt height=13.38744pt/> describes
+the dry Coulomb friction, while <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/85e60dfc14844168fd12baa5bfd2517d.svg?invert_in_darkmode" align=middle width=8.2704105pt height=22.06347pt/> is the viscous resistance
 turbulent friction parameter. They can be assigned in the input file.
 
-The quantities <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/bb27d4a8b3fae04868a4f2e195a596ad.svg?invert_in_darkmode" align=middle width=16.334505pt height=22.06347pt/> and <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/ad77f8201829bd1541aa322900782978.svg?invert_in_darkmode" align=middle width=15.95979pt height=22.06347pt/> are the curvatures in the axis direction,
+The quantities <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/bb27d4a8b3fae04868a4f2e195a596ad.svg?invert_in_darkmode" align=middle width=16.334505pt height=22.06347pt/> and <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/ad77f8201829bd1541aa322900782978.svg?invert_in_darkmode" align=middle width=15.95979pt height=22.06347pt/> are the curvatures in the axis direction,
 and they are calculated from the terrain, as shown in the previous
 section.
 
@@ -135,23 +135,23 @@ the granular flow of interest cannot be calculated analytically, thus a
 numerical approach is required. The temporal discretion of the model is
 based on an Implicit-Explicit (IMEX) Runge-Kutta scheme. If we rewrite
 the governing equations in the form:
-<p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/d4c7f9f40cd37aa4d4a0df8b1f8a08ab.svg?invert_in_darkmode" align=middle width=142.362495pt height=16.438356pt/></p> where the term
-<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/da035dc18265bb02e49b77b3ff4c6a4c.svg?invert_in_darkmode" align=middle width=38.15328pt height=23.88969pt/> represent stiff terms while the term <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/701722b453d4974571f3b519a4a11853.svg?invert_in_darkmode" align=middle width=42.514065pt height=23.88969pt/>
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/d4c7f9f40cd37aa4d4a0df8b1f8a08ab.svg?invert_in_darkmode" align=middle width=142.362495pt height=16.438356pt/></p> where the term
+<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/da035dc18265bb02e49b77b3ff4c6a4c.svg?invert_in_darkmode" align=middle width=38.15328pt height=23.88969pt/> represent stiff terms while the term <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/701722b453d4974571f3b519a4a11853.svg?invert_in_darkmode" align=middle width=42.514065pt height=23.88969pt/>
 consists of the divergence terms and other non-stiff terms, then an IMEX
 Runge-Kutta scheme consists of applying an implicit discretization to
 the stiff terms and an explicit one to the non stiff terms. Applying the
 scheme to the previous system of equations we obtain
-<p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/eaf8b7117d472ec877e096c2c5d76c4e.svg?invert_in_darkmode" align=middle width=488.8554pt height=48.710145pt/></p>
-<p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/9b8dad1ff25bc00f99fa3720d9e16701.svg?invert_in_darkmode" align=middle width=379.0479pt height=45.274185pt/></p> IMEX
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/eaf8b7117d472ec877e096c2c5d76c4e.svg?invert_in_darkmode" align=middle width=488.8554pt height=48.710145pt/></p>
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/9b8dad1ff25bc00f99fa3720d9e16701.svg?invert_in_darkmode" align=middle width=379.0479pt height=45.274185pt/></p> IMEX
 Runge-Kutta schemes can be represented by a *double tableau* in the
-usual Butcher notation, <p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/9ed7f12598e863ad900dfd7e266894ec.svg?invert_in_darkmode" align=middle width=138.01722pt height=37.025505pt/></p> where $\tilde{A} = (\tilde{a}_{jk})$ and
-<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/44f5f5d368d85ed4ec31b853ffea3e8b.svg?invert_in_darkmode" align=middle width=70.235715pt height=23.88969pt/> for <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/f1466026084db1494695f702993ed354.svg?invert_in_darkmode" align=middle width=99.33363pt height=22.06347pt/>, i.e. the matrices of the explicit
+usual Butcher notation, <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/9ed7f12598e863ad900dfd7e266894ec.svg?invert_in_darkmode" align=middle width=138.01722pt height=37.025505pt/></p> where $\tilde{A} = (\tilde{a}_{jk})$ and
+<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/44f5f5d368d85ed4ec31b853ffea3e8b.svg?invert_in_darkmode" align=middle width=70.235715pt height=23.88969pt/> for <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/f1466026084db1494695f702993ed354.svg?invert_in_darkmode" align=middle width=99.33363pt height=22.06347pt/>, i.e. the matrices of the explicit
 and implicit coefficients, respectively.
 
 The IMEX scheme used in this work satisfy a particular condition, i.e.
-<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/f86db5bf2fd2af8baa3fa7746f4d8670.svg?invert_in_darkmode" align=middle width=53.340705pt height=20.41941pt/> for <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/008db3b274725b827347ee839008e418.svg?invert_in_darkmode" align=middle width=39.0258pt height=22.06347pt/>. This family of IMEX schemes are called Direct
+<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/f86db5bf2fd2af8baa3fa7746f4d8670.svg?invert_in_darkmode" align=middle width=53.340705pt height=20.41941pt/> for <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/008db3b274725b827347ee839008e418.svg?invert_in_darkmode" align=middle width=39.0258pt height=22.06347pt/>. This family of IMEX schemes are called Direct
 Implicit Runge-Kutta (DIRK) schemes. For example, the coefficients used
-for the <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/fc48bcf588cc46bc21283e0099f9ef2f.svg?invert_in_darkmode" align=middle width=21.84204pt height=27.14481pt/> order schemes are the following: <p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/bc4ce82f9ffc9665b214d5144eccb538.svg?invert_in_darkmode" align=middle width=312.3285pt height=76.27389pt/></p>
+for the <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/fc48bcf588cc46bc21283e0099f9ef2f.svg?invert_in_darkmode" align=middle width=21.84204pt height=27.14481pt/> order schemes are the following: <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/bc4ce82f9ffc9665b214d5144eccb538.svg?invert_in_darkmode" align=middle width=312.3285pt height=76.27389pt/></p>
 
 To apply the IMEX Runge-Kutta schemes to the system of partial
 differential equation describing the shallow-water granular flow, we
@@ -184,9 +184,9 @@ the interfaces. The details of this scheme can be found in @cus.
 
 In the article it is shown that this method brings to an ordinary
 differential equations system for the average of the variables
-<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/90a14c6a437545ff721ce5b510907ebe.svg?invert_in_darkmode" align=middle width=31.4325pt height=27.04944pt/> in each cell:
-<p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/d8d60ef83c7f8b63f58cf0021290a5dd.svg?invert_in_darkmode" align=middle width=520.60965pt height=44.379885pt/></p>
-where <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/873436bc4dab6bb9f1d5a478091b799e.svg?invert_in_darkmode" align=middle width=22.571175pt height=21.78924pt/> and <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/c830be8ff32bc6a787295a2318ce1e4d.svg?invert_in_darkmode" align=middle width=22.196295pt height=21.78924pt/> are the numerical fluxes,
+<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/90a14c6a437545ff721ce5b510907ebe.svg?invert_in_darkmode" align=middle width=31.4325pt height=27.04944pt/> in each cell:
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/d8d60ef83c7f8b63f58cf0021290a5dd.svg?invert_in_darkmode" align=middle width=520.60965pt height=44.379885pt/></p>
+where <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/873436bc4dab6bb9f1d5a478091b799e.svg?invert_in_darkmode" align=middle width=22.571175pt height=21.78924pt/> and <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/c830be8ff32bc6a787295a2318ce1e4d.svg?invert_in_darkmode" align=middle width=22.196295pt height=21.78924pt/> are the numerical fluxes,
 calculated from the value of the variables in the interfaces of the
 cells.
 
@@ -194,9 +194,9 @@ From the average value of the variables we can operate a linear
 reconstruction in order to obtain the variables in each point of the
 cell. In particular in the centres of the interfaces (in the program
 they are indicated with `q_interfaceE` and so on, where E means East, W
-means West, N means North and S means South) <p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/4a8a55b91550c09eb6fa1ba2cb62135e.svg?invert_in_darkmode" align=middle width=416.56065pt height=73.8342pt/></p>
-where <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/8aaf63e6bd58e65d423f88384ab4e7f3.svg?invert_in_darkmode" align=middle width=22.320045pt height=21.78924pt/> is the derivative of the variables with respect to
-<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/332cc365a4987aacce0ead01b8bdcc0b.svg?invert_in_darkmode" align=middle width=9.717345pt height=13.38744pt/>, and <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/21eaa380ed0fc3171adb585caa99f40a.svg?invert_in_darkmode" align=middle width=21.945165pt height=21.78924pt/> with respect to <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/deceeaf6940a8c7a5a02373728002b0f.svg?invert_in_darkmode" align=middle width=8.971545pt height=13.38744pt/>. These derivatives are
+means West, N means North and S means South) <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/4a8a55b91550c09eb6fa1ba2cb62135e.svg?invert_in_darkmode" align=middle width=416.56065pt height=73.8342pt/></p>
+where <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/8aaf63e6bd58e65d423f88384ab4e7f3.svg?invert_in_darkmode" align=middle width=22.320045pt height=21.78924pt/> is the derivative of the variables with respect to
+<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/332cc365a4987aacce0ead01b8bdcc0b.svg?invert_in_darkmode" align=middle width=9.717345pt height=13.38744pt/>, and <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/21eaa380ed0fc3171adb585caa99f40a.svg?invert_in_darkmode" align=middle width=21.945165pt height=21.78924pt/> with respect to <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/deceeaf6940a8c7a5a02373728002b0f.svg?invert_in_darkmode" align=middle width=8.971545pt height=13.38744pt/>. These derivatives are
 calculated using an opportune limiter. In the input file it is possible
 to choose it: 0 means we use 0 as value of the derivative, 1 stands for
 the *MinMod* limiter, 2 for *Superbee* and 3 for *Van Leer*.
@@ -207,13 +207,13 @@ data-label="fig:ghost"></span>](figures/ghost_cells-crop.jpg)
 In order to calculate the numerical fluxes (`H_interfaceR` and so on in
 the code), we need to know the values of the variables at the two sides
 of the interfaces. For example for a right vertical side
-<p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/c3158574ebd29a55136c5d85536fb19e.svg?invert_in_darkmode" align=middle width=412.99665pt height=114.973485pt/></p>
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/c3158574ebd29a55136c5d85536fb19e.svg?invert_in_darkmode" align=middle width=412.99665pt height=114.973485pt/></p>
 we need the value of the variables and the local speeds at the right and
 at the left of the interface. This calculation is performed in the
 subroutine `eval_flux_KT` in *solver\_2d.f90*.
 
-The local speeds of flux propagation <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/b02828fffb5e5b59ae7720ea57c1378a.svg?invert_in_darkmode" align=middle width=45.916365pt height=27.54279pt/> and
-<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/0b508de20e8e06dfbaa76d17aa13fdc8.svg?invert_in_darkmode" align=middle width=45.916365pt height=27.54279pt/> are <p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/61b19224456baf48e65aab84a744c84d.svg?invert_in_darkmode" align=middle width=394.60905pt height=67.605615pt/></p>
+The local speeds of flux propagation <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/b02828fffb5e5b59ae7720ea57c1378a.svg?invert_in_darkmode" align=middle width=45.916365pt height=27.54279pt/> and
+<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/0b508de20e8e06dfbaa76d17aa13fdc8.svg?invert_in_darkmode" align=middle width=45.916365pt height=27.54279pt/> are <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/61b19224456baf48e65aab84a744c84d.svg?invert_in_darkmode" align=middle width=394.60905pt height=67.605615pt/></p>
 
 In the case of boundary cells we consider special cells, that we name
 ghost cells (see Figure \[fig:ghost\]). They are adjacent to the
@@ -221,12 +221,12 @@ boundary in order to provide values at the empty side of the interfaces.
 These values can be given by boundary conditions or by adjacent cells.
 
 Moreover in the code it is performed a correction for low waters (see
-formula (3.24) of @kep) and for preserving the positivity of <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/>. This
+formula (3.24) of @kep) and for preserving the positivity of <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/>. This
 is done by formulas (3.20)-(3.23) taken from the same article and it can
 be found in the `reconstruction` subroutine in *solver\_2d.f90*. It is
 important to note that in order to verify the theorem of positivity (see
 formula (3.32)) the coefficient of the CFL condition must be below
-<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/512128b1ead18bed472a510dafa27a24.svg?invert_in_darkmode" align=middle width=29.54622pt height=20.41941pt/>.
+<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/512128b1ead18bed472a510dafa27a24.svg?invert_in_darkmode" align=middle width=29.54622pt height=20.41941pt/>.
 
 Implicit solver
 ---------------
@@ -258,7 +258,7 @@ In order to perform both ideal and realistic simulations, we need to
 include a terrain where the fluid can move on. For simulating a wide
 number of tests it is useful to obtain the topography from different
 sources. In particular the software allows to upload topography, that we
-indicate with <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/61e84f854bc6258d4108d08d4c4a0852.svg?invert_in_darkmode" align=middle width=13.6158pt height=21.69783pt/>, directly from a DEM or defined by few points at the
+indicate with <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/61e84f854bc6258d4108d08d4c4a0852.svg?invert_in_darkmode" align=middle width=13.6158pt height=21.69783pt/>, directly from a DEM or defined by few points at the
 end of the input file. Moreover with small modification of the code it
 is possible to define the topography also through a function.
 
@@ -266,10 +266,10 @@ Creation of a 3D terrain
 ------------------------
 
 As we will see, the program creates a rectangular and uniform grid in
-the domain. It is defined by the initial coordinates in <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/332cc365a4987aacce0ead01b8bdcc0b.svg?invert_in_darkmode" align=middle width=9.717345pt height=13.38744pt/> and <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/deceeaf6940a8c7a5a02373728002b0f.svg?invert_in_darkmode" align=middle width=8.971545pt height=13.38744pt/> and
+the domain. It is defined by the initial coordinates in <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/332cc365a4987aacce0ead01b8bdcc0b.svg?invert_in_darkmode" align=middle width=9.717345pt height=13.38744pt/> and <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/deceeaf6940a8c7a5a02373728002b0f.svg?invert_in_darkmode" align=middle width=8.971545pt height=13.38744pt/> and
 by the number and the size of cells in which we want to split the domain
 (respectively `comp_cells_x`, `comp_cells_y` and `cell_size`). In the
-formulas we indicate the last one with <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/3919bbc84b8079e27194efe99a1f6a80.svg?invert_in_darkmode" align=middle width=23.415975pt height=21.69783pt/>; note that from the
+formulas we indicate the last one with <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/3919bbc84b8079e27194efe99a1f6a80.svg?invert_in_darkmode" align=middle width=23.415975pt height=21.69783pt/>; note that from the
 Courant-Friedrichs-Lewy (CFL) condition the integration time step
 depends on the space resolution.
 
@@ -282,8 +282,8 @@ a linear interpolation of the height values is performed.
 Because we need to calculate fluxes, we have to know the height of the
 terrain not only in the centre of the cells, but also in the centre of
 the interfaces (see Figure \[fig:grid\]). They are the side of the cells
-and their number is `comp_interfaces_x`<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/bdbf342b57819773421273d508dba586.svg?invert_in_darkmode" align=middle width=13.107765pt height=18.41037pt/>`comp_cells_y` (vertical
-sides) plus `comp_cells_x`<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/bdbf342b57819773421273d508dba586.svg?invert_in_darkmode" align=middle width=13.107765pt height=18.41037pt/>`comp_interfaces_y` (horizontal
+and their number is `comp_interfaces_x`<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/bdbf342b57819773421273d508dba586.svg?invert_in_darkmode" align=middle width=13.107765pt height=18.41037pt/>`comp_cells_y` (vertical
+sides) plus `comp_cells_x`<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/bdbf342b57819773421273d508dba586.svg?invert_in_darkmode" align=middle width=13.107765pt height=18.41037pt/>`comp_interfaces_y` (horizontal
 sides).
 
 ![*Example of a 2D grid and a view of a single cell.*<span
@@ -293,31 +293,31 @@ data-label="fig:grid"></span>](figures/batimetry_model-crop.jpg "fig:")
 
 Following @kep, we define a piecewise linear approximation of the
 terrain. We assign the uploaded/calculated values of the height in the
-matrix `B_ver` (<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/daabe166c36861a9ce560f90a154e914.svg?invert_in_darkmode" align=middle width=29.35779pt height=21.69783pt/> in the formulas, whose indexes <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/577f0aa5510fdc977cdcb0695dc5dd03.svg?invert_in_darkmode" align=middle width=36.28614pt height=23.88969pt/>
+matrix `B_ver` (<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/daabe166c36861a9ce560f90a154e914.svg?invert_in_darkmode" align=middle width=29.35779pt height=21.69783pt/> in the formulas, whose indexes <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/577f0aa5510fdc977cdcb0695dc5dd03.svg?invert_in_darkmode" align=middle width=36.28614pt height=23.88969pt/>
 correspond to the vertexes of the cells). Departing from them, we build
 linearly the values in the interfaces centres (`B_stag_x(j+1,k)` and
 `B_stag_y(j,k+1)`) and in the centre of the cells (`B_cent(j,k)`, that
 is also the mean value on the cell), which are respectively
-<p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/c90a00f20e7d609948ce3e665f55f198.svg?invert_in_darkmode" align=middle width=431.7753pt height=72.555615pt/></p>
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/c90a00f20e7d609948ce3e665f55f198.svg?invert_in_darkmode" align=middle width=431.7753pt height=72.555615pt/></p>
 Because we need also informations about the slope and the curvature of
 the terrain, we have to calculate the derivatives of the topography both
-in <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/332cc365a4987aacce0ead01b8bdcc0b.svg?invert_in_darkmode" align=middle width=9.717345pt height=13.38744pt/> and <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/deceeaf6940a8c7a5a02373728002b0f.svg?invert_in_darkmode" align=middle width=8.971545pt height=13.38744pt/> directions (for details see @fis). For the slope we
-define `B_prime_x` and `B_prime_y` <p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/6533e7904759885e863d079c25a744c6.svg?invert_in_darkmode" align=middle width=396.10395pt height=36.93261pt/></p>
-In a similar way we define the second derivatives <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/0d5215a7837cefbc033f05889428175b.svg?invert_in_darkmode" align=middle width=29.35779pt height=21.69783pt/> and
-<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/296259d57525c4f7653185cfbe22c629.svg?invert_in_darkmode" align=middle width=29.35779pt height=24.93975pt/>, from which we can calculate the curvature `curv_x` and
+in <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/332cc365a4987aacce0ead01b8bdcc0b.svg?invert_in_darkmode" align=middle width=9.717345pt height=13.38744pt/> and <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/deceeaf6940a8c7a5a02373728002b0f.svg?invert_in_darkmode" align=middle width=8.971545pt height=13.38744pt/> directions (for details see @fis). For the slope we
+define `B_prime_x` and `B_prime_y` <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/6533e7904759885e863d079c25a744c6.svg?invert_in_darkmode" align=middle width=396.10395pt height=36.93261pt/></p>
+In a similar way we define the second derivatives <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/0d5215a7837cefbc033f05889428175b.svg?invert_in_darkmode" align=middle width=29.35779pt height=21.69783pt/> and
+<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/296259d57525c4f7653185cfbe22c629.svg?invert_in_darkmode" align=middle width=29.35779pt height=24.93975pt/>, from which we can calculate the curvature `curv_x` and
 `curv_y`
-<p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/6a8bf8b9c148628e60d1b25e2ebbe7ad.svg?invert_in_darkmode" align=middle width=353.08185pt height=54.899295pt/></p> Moreover for each
-cell we can define the tangential (<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/0bbdc4697970608c894d024f4119ac1d.svg?invert_in_darkmode" align=middle width=21.329055pt height=21.78924pt/> and <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/0f48d1668c7bc59dee40f923426bc7a6.svg?invert_in_darkmode" align=middle width=21.53349pt height=21.78924pt/>)
-and normal (<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/843c5eaa79df081b21ca756a0eaa8d13.svg?invert_in_darkmode" align=middle width=15.116805pt height=21.78924pt/>) unitary vectors to the surface that defines the
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/6a8bf8b9c148628e60d1b25e2ebbe7ad.svg?invert_in_darkmode" align=middle width=353.08185pt height=54.899295pt/></p> Moreover for each
+cell we can define the tangential (<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/0bbdc4697970608c894d024f4119ac1d.svg?invert_in_darkmode" align=middle width=21.329055pt height=21.78924pt/> and <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/0f48d1668c7bc59dee40f923426bc7a6.svg?invert_in_darkmode" align=middle width=21.53349pt height=21.78924pt/>)
+and normal (<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/843c5eaa79df081b21ca756a0eaa8d13.svg?invert_in_darkmode" align=middle width=15.116805pt height=21.78924pt/>) unitary vectors to the surface that defines the
 terrain (see Figure \[fig:sur\]). In the dynamical equations we will
-consider the quantities <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/08926724d3ef194857807025173aaf91.svg?invert_in_darkmode" align=middle width=15.61725pt height=13.38744pt/>, <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/6b6744ce28bcf96f11b21c52f6c47c2f.svg?invert_in_darkmode" align=middle width=15.242535pt height=13.38744pt/> and <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/e6c7d6720ba15dfb8cba1cdc896fde9c.svg?invert_in_darkmode" align=middle width=14.915175pt height=13.38744pt/>, that are the components
-of the gravity vector <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/777eaa10e26c68def96d3c8af32c8485.svg?invert_in_darkmode" align=middle width=97.005975pt height=23.88969pt/> with respect to the new
-base. Because only the last component of <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/4f66b30a1121cb7479eee39a8ff47a1a.svg?invert_in_darkmode" align=middle width=10.03695pt height=13.84416pt/> is different from 0
+consider the quantities <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/08926724d3ef194857807025173aaf91.svg?invert_in_darkmode" align=middle width=15.61725pt height=13.38744pt/>, <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/6b6744ce28bcf96f11b21c52f6c47c2f.svg?invert_in_darkmode" align=middle width=15.242535pt height=13.38744pt/> and <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/e6c7d6720ba15dfb8cba1cdc896fde9c.svg?invert_in_darkmode" align=middle width=14.915175pt height=13.38744pt/>, that are the components
+of the gravity vector <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/777eaa10e26c68def96d3c8af32c8485.svg?invert_in_darkmode" align=middle width=97.005975pt height=23.88969pt/> with respect to the new
+base. Because only the last component of <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/4f66b30a1121cb7479eee39a8ff47a1a.svg?invert_in_darkmode" align=middle width=10.03695pt height=13.84416pt/> is different from 0
 and we have to perform a scalar product with the new vectors, we need
-just to calculate the last component of the vectors <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/0bbdc4697970608c894d024f4119ac1d.svg?invert_in_darkmode" align=middle width=21.329055pt height=21.78924pt/>,
-<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/0f48d1668c7bc59dee40f923426bc7a6.svg?invert_in_darkmode" align=middle width=21.53349pt height=21.78924pt/> and <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/843c5eaa79df081b21ca756a0eaa8d13.svg?invert_in_darkmode" align=middle width=15.116805pt height=21.78924pt/>. In the software they are stored in the
-variable `grav_surf`. The components of <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/4f66b30a1121cb7479eee39a8ff47a1a.svg?invert_in_darkmode" align=middle width=10.03695pt height=13.84416pt/> are
-<p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/e50f0e3249e4ea8c7b3b2208fbc9ef02.svg?invert_in_darkmode" align=middle width=608.5233pt height=54.899295pt/></p>
+just to calculate the last component of the vectors <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/0bbdc4697970608c894d024f4119ac1d.svg?invert_in_darkmode" align=middle width=21.329055pt height=21.78924pt/>,
+<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/0f48d1668c7bc59dee40f923426bc7a6.svg?invert_in_darkmode" align=middle width=21.53349pt height=21.78924pt/> and <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/843c5eaa79df081b21ca756a0eaa8d13.svg?invert_in_darkmode" align=middle width=15.116805pt height=21.78924pt/>. In the software they are stored in the
+variable `grav_surf`. The components of <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/4f66b30a1121cb7479eee39a8ff47a1a.svg?invert_in_darkmode" align=middle width=10.03695pt height=13.84416pt/> are
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/e50f0e3249e4ea8c7b3b2208fbc9ef02.svg?invert_in_darkmode" align=middle width=608.5233pt height=54.899295pt/></p>
 
 ![*Tangential and normal vectors to the surface.*<span
 data-label="fig:sur"></span>](figures/terna-crop.jpg)
@@ -362,19 +362,19 @@ and an exercise taken from @kep, we switch off the rheology from the
 code. In the third and last test we perform a simulation of a
 gravitational flow on a realistic topography.
 
-![*Test 1: thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left),
+![*Test 1: thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left),
 after 0.1 second (top right), after 0.2 seconds (bottom left) and after
 0.4 seconds (bottom right).*<span
 data-label="fig:test1"></span>](figures/riemann0.jpg "fig:") ![*Test 1:
-thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left), after 0.1
+thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left), after 0.1
 second (top right), after 0.2 seconds (bottom left) and after 0.4
 seconds (bottom right).*<span
 data-label="fig:test1"></span>](figures/riemann1.jpg "fig:")\
-![*Test 1: thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left),
+![*Test 1: thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left),
 after 0.1 second (top right), after 0.2 seconds (bottom left) and after
 0.4 seconds (bottom right).*<span
 data-label="fig:test1"></span>](figures/riemann2.jpg "fig:") ![*Test 1:
-thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left), after 0.1
+thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left), after 0.1
 second (top right), after 0.2 seconds (bottom left) and after 0.4
 seconds (bottom right).*<span
 data-label="fig:test1"></span>](figures/riemann4.jpg "fig:")
@@ -400,9 +400,9 @@ We set initial velocities to 0 and at the left of a certain coordinate
 and at the right `hB_R` of 0.5 meters.
 
 In this case the flow will move in the West-East direction; the variable
-<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/6c4adbc36120d62b98deef2a20d5d303.svg?invert_in_darkmode" align=middle width=8.880135pt height=13.38744pt/> does not have any influence to the result. The same test can be
+<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/6c4adbc36120d62b98deef2a20d5d303.svg?invert_in_darkmode" align=middle width=8.880135pt height=13.38744pt/> does not have any influence to the result. The same test can be
 performed in the direction South-North and the result has the same
-qualitative behaviour. In this second case the variable <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/6dbb78540bd76da3f1625782d42d6d16.svg?invert_in_darkmode" align=middle width=9.732525pt height=13.38744pt/> is 0
+qualitative behaviour. In this second case the variable <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/6dbb78540bd76da3f1625782d42d6d16.svg?invert_in_darkmode" align=middle width=9.732525pt height=13.38744pt/> is 0
 everywhere (apart from numerical fluctuations).
 
 The equations we used in this case differ from  just for a small
@@ -414,19 +414,19 @@ In the output we can see the classic solution, where a wave front (at
 the right) and a rarefaction wave (at the left) come out from leaving
 the water fall (see Figure \[fig:test1\]).
 
-![*Test 2: thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left),
+![*Test 2: thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left),
 after 1 second (top right), after 2 seconds (bottom left) and after 4
 seconds (bottom right).*<span
 data-label="fig:test2"></span>](figures/kurganov0.jpg "fig:") ![*Test 2:
-thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left), after 1
+thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left), after 1
 second (top right), after 2 seconds (bottom left) and after 4 seconds
 (bottom right).*<span
 data-label="fig:test2"></span>](figures/kurganov1.jpg "fig:")\
-![*Test 2: thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left),
+![*Test 2: thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left),
 after 1 second (top right), after 2 seconds (bottom left) and after 4
 seconds (bottom right).*<span
 data-label="fig:test2"></span>](figures/kurganov2.jpg "fig:") ![*Test 2:
-thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left), after 1
+thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left), after 1
 second (top right), after 2 seconds (bottom left) and after 4 seconds
 (bottom right).*<span
 data-label="fig:test2"></span>](figures/kurganov4.jpg "fig:")
@@ -436,15 +436,15 @@ Test 2: Riverbed
 
 We try to test the code with the last example of @kep. In this case it
 is simulated a river on a realistic discontinuous bottom, defined by the
-function <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/61e84f854bc6258d4108d08d4c4a0852.svg?invert_in_darkmode" align=middle width=13.6158pt height=21.69783pt/> (formula (4.10) of the article):
-<p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/9c468023ca4c271abe439f6b847377cd.svg?invert_in_darkmode" align=middle width=504.34395pt height=32.9901pt/></p>
-where <p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/fc455f93a47fcc0f8595c98af8608c39.svg?invert_in_darkmode" align=middle width=374.9955pt height=69.041775pt/></p> The initial conditions are given instead in (4.11):
-<p align="center"><img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/f666d446e256315b27f8e3cfbb1a1f58.svg?invert_in_darkmode" align=middle width=196.2147pt height=113.37414pt/></p>
+function <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/61e84f854bc6258d4108d08d4c4a0852.svg?invert_in_darkmode" align=middle width=13.6158pt height=21.69783pt/> (formula (4.10) of the article):
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/9c468023ca4c271abe439f6b847377cd.svg?invert_in_darkmode" align=middle width=504.34395pt height=32.9901pt/></p>
+where <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/fc455f93a47fcc0f8595c98af8608c39.svg?invert_in_darkmode" align=middle width=374.9955pt height=69.041775pt/></p> The initial conditions are given instead in (4.11):
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/f666d446e256315b27f8e3cfbb1a1f58.svg?invert_in_darkmode" align=middle width=196.2147pt height=113.37414pt/></p>
 
 As in the previous test we use the simpler version of the equations , in
 order to compare our result to that of the paper. If the user wants to
 perform this test, he must set `rheology_flag` F, `fischer_flag` F and
-the parameter `grav` to <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/17260e4f2c808d3d1037e4c64628568c.svg?invert_in_darkmode" align=middle width=21.32691pt height=20.41941pt/>.
+the parameter `grav` to <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/17260e4f2c808d3d1037e4c64628568c.svg?invert_in_darkmode" align=middle width=21.32691pt height=20.41941pt/>.
 
 We do not give here all the details about this example; however the
 reader can look at the paper for a description more accurate. We show
@@ -455,22 +455,22 @@ step for the validation of the software. In fact in this test the
 software has to deal with a discontinuous topography and also with dry
 regions of the domain (white in the pictures).
 
-![*Test 3: thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left),
+![*Test 3: thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left),
 after 60 second (top right), after 120 seconds (bottom left) and after
 180 seconds (bottom right). The white lines are the level curves of the
 topography.*<span
 data-label="fig:test3"></span>](figures/dem0.jpg "fig:") ![*Test 3:
-thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left), after 60
+thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left), after 60
 second (top right), after 120 seconds (bottom left) and after 180
 seconds (bottom right). The white lines are the level curves of the
 topography.*<span
 data-label="fig:test3"></span>](figures/dem6.jpg "fig:")\
-![*Test 3: thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left),
+![*Test 3: thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left),
 after 60 second (top right), after 120 seconds (bottom left) and after
 180 seconds (bottom right). The white lines are the level curves of the
 topography.*<span
 data-label="fig:test3"></span>](figures/dem12.jpg "fig:") ![*Test 3:
-thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left), after 60
+thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water at the initial time (top left), after 60
 second (top right), after 120 seconds (bottom left) and after 180
 seconds (bottom right). The white lines are the level curves of the
 topography.*<span
@@ -489,11 +489,11 @@ Because we want to treat implicitly the rheology terms , we need to set
 `n_RK` equal to 2.
 
 We took a DEM of the Etna Mountain and we placed a fluid column of
-volume <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/f33c567d076d102f5e75cf6ded04ee08.svg?invert_in_darkmode" align=middle width=51.623715pt height=25.9941pt/> <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/d7690fcd6ed35f2b6db0419dcd2bed0c.svg?invert_in_darkmode" align=middle width=21.307935pt height=25.9941pt/> (parameter `released_volume`) with centre in
-<img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/4c59d46ab5574f81d599fc49d1a31eac.svg?invert_in_darkmode" align=middle width=127.263345pt height=23.88969pt/> (parameters `x_release` and `y_release`). By default
+volume <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/f33c567d076d102f5e75cf6ded04ee08.svg?invert_in_darkmode" align=middle width=51.623715pt height=25.9941pt/> <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/d7690fcd6ed35f2b6db0419dcd2bed0c.svg?invert_in_darkmode" align=middle width=21.307935pt height=25.9941pt/> (parameter `released_volume`) with centre in
+<img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/4c59d46ab5574f81d599fc49d1a31eac.svg?invert_in_darkmode" align=middle width=127.263345pt height=23.88969pt/> (parameters `x_release` and `y_release`). By default
 we consider that the pile has height equal to the radius. Note that the
 domain we define must be internal to the downloaded DEM; in this case we
-chose <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/8c94654411d34d7ea4c2d7fecd48b00e.svg?invert_in_darkmode" align=middle width=279.774pt height=23.88969pt/>.
+chose <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/8c94654411d34d7ea4c2d7fecd48b00e.svg?invert_in_darkmode" align=middle width=279.774pt height=23.88969pt/>.
 
 If the user wants to perform this test, he must set `rheology_flag` T
 and `fischer_flag` T. We chose the parameters `grav`, `mu` and `xi`
@@ -535,10 +535,10 @@ numerical model for the propagation of gravitational flows on 3D
 topographies stipulated on 12/09/2016 in the context of INGV-DPC B2,
 Objective 4, Subtask D1.
 
-![*Test 3: thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water after 180 seconds from the volume
+![*Test 3: thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water after 180 seconds from the volume
 release.*<span
 data-label="fig:gis"></span>](figures/qgis_dem18bis.jpg "fig:") ![*Test
-3: thickness <img src="https://rawgit.com/demichie/IMEX_SfloW2D.wiki/master/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water after 180 seconds from the volume
+3: thickness <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/2ad9d098b937e46f9f58968551adac57.svg?invert_in_darkmode" align=middle width=9.79341pt height=22.06347pt/> of the water after 180 seconds from the volume
 release.*<span data-label="fig:gis"></span>](figures/legenda.jpg "fig:")
 
 Download and compilation instructions
