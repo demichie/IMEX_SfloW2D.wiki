@@ -3,7 +3,7 @@
 
 [[Mathematical model]]
 
-# Tutorials
-[[Tutorial 1]]
+# Examples
+[[Example 1]]
 
-[[Tutorial 2]]
+[[Example 2]]
