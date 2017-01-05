@@ -10,12 +10,12 @@ In _examples/Wang2004/150x70/_ a grid of 150x70 cells with a cell size of 0.2 is
 
 To run the examples, if you have already compiled the code, copy or link the executable from the folder bin to the folder where you have the files, for example:
 
-    cp bin/IMEX_SfloW2d examples/Wang2004/150x70
+> cp bin/IMEX_SfloW2d examples/Wang2004/150x70
 
 Then move to the folder
 
-cd examples/Wang2004/150x70
+> cd examples/Wang2004/150x70
 
 And finally launch the executable
 
-./IMEX_SfloW2d
+> ./IMEX_SfloW2d
