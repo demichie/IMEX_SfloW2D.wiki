@@ -8,5 +8,5 @@ In order to compare our result to that of the paper, for this example we use a s
 We do not give here all the details about this example; however the reader can look at the paper for a description more accurate. We show just the output for the water thickness (see Figure \[fig:test2\]) and
 we invite the reader to compare our plots with those of Kurganov and Petrova. The correspondence is very good and it is an important first step for the validation of the software. In fact in this test the software has to deal with a discontinuous topography and also with dry regions of the domain (white in the pictures).
 
-<a name="myfootnote1">1</a>: Kurganov, A. & Petrova, G. _A second-order well-balanced positivity preserving central-upwind scheme for the Saint-Venant system_, Communications in Mathematical Sciences, International Press of Boston, 2007, 5, 133-160
+<a name="myfootnote1"><sup>1</sup></a>: Kurganov, A. & Petrova, G. _A second-order well-balanced positivity preserving central-upwind scheme for the Saint-Venant system_, Communications in Mathematical Sciences, International Press of Boston, 2007, 5, 133-160
 
