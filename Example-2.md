@@ -20,6 +20,9 @@ And finally launch the executable
 
 > ./IMEX_SfloW2d
 
+The output of the simulation is plotted in the next figure. The height of the flow h is shown at the initial time (top left), after 1 second (top right), after 2 seconds (bottom left) and after 4 seconds (bottom right).
+
+![2D Example form K&P, 2007](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/kurganov.png)
 
 
 <a name="myfootnote1"><sup>1</sup></a>: Kurganov, A. & Petrova, G. _A second-order well-balanced positivity preserving central-upwind scheme for the Saint-Venant system_, Communications in Mathematical Sciences, International Press of Boston, 2007, 5, 133-160
