@@ -6,9 +6,7 @@ where <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_Sflo
 In order to compare our result to that of the paper, for this example we use a simpler version of the model, with the friction term linearly proportional to the flow velocity and to a function of flow thickness. If the user wants to perform this test, he must set in the input file `rheology_flag` to F (false), `fischer_flag` to F and the parameter `grav` to <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/17260e4f2c808d3d1037e4c64628568c.svg?invert_in_darkmode" align=middle width=21.32691pt height=20.41941pt/>.
 
 
-This example can be found in the folder _examples/Kurganov2007_ with different number of cells
-
-In _examples/Kurganov2007/100x100/_ a grid of 100x100 cells with a cell size of 0.02 is used (as in the original paper of Kurganov & Petrova, 2007). In _examples/Kurganov2007/200x200/_ a refined grid of 200x200 cells with a cell size of 0.01 is used.
+This example can be found in the folder _examples/Kurganov2007_ in two versions with different number of cells. In _examples/Kurganov2007/100x100/_ a grid of 100x100 cells with a cell size of 0.02 is used (as in the original paper of Kurganov & Petrova, 2007). In _examples/Kurganov2007/200x200/_ a refined grid of 200x200 cells with a cell size of 0.01 is used.
 
 To run the examples, if you have already compiled the code, copy or link the executable from the folder bin to the folder where you have the files, for example:
 
