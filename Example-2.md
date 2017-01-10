@@ -5,8 +5,24 @@ where <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_Sflo
 
 In order to compare our result to that of the paper, for this example we use a simpler version of the model, with the friction term linearly proportional to the flow velocity and to a function of flow thickness. If the user wants to perform this test, he must set in the input file `rheology_flag` to F (false), `fischer_flag` to F and the parameter `grav` to <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/17260e4f2c808d3d1037e4c64628568c.svg?invert_in_darkmode" align=middle width=21.32691pt height=20.41941pt/>.
 
-We do not give here all the details about this example; however the reader can look at the paper for a description more accurate. We show just the output for the water thickness (see Figure \[fig:test2\]) and
-we invite the reader to compare our plots with those of Kurganov and Petrova. The correspondence is very good and it is an important first step for the validation of the software. In fact in this test the software has to deal with a discontinuous topography and also with dry regions of the domain (white in the pictures).
+
+This example can be found in the folder _examples/Kurganov2007_ with different number of cells
+
+In _examples/Kurganov2007/100x100/_ a grid of 100x100 cells with a cell size of 0.02 is used (as in the original paper of Kurganov & Petrova, 2007). In _examples/Kurganov2007/200x200/_ a refined grid of 200x200 cells with a cell size of 0.01 is used.
+
+To run the examples, if you have already compiled the code, copy or link the executable from the folder bin to the folder where you have the files, for example:
+
+> cp bin/IMEX_SfloW2d examples/Kurganov2007/100x100
+
+Then change your working directory to the example folder
+
+> cd examples/Kurganov2007/100x100
+
+And finally launch the executable
+
+> ./IMEX_SfloW2d
+
+
 
 <a name="myfootnote1"><sup>1</sup></a>: Kurganov, A. & Petrova, G. _A second-order well-balanced positivity preserving central-upwind scheme for the Saint-Venant system_, Communications in Mathematical Sciences, International Press of Boston, 2007, 5, 133-160
 
