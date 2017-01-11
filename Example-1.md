@@ -10,7 +10,7 @@ To run the examples, if you have already compiled the code, copy or link the exe
 
 > cp bin/IMEX_SfloW2d examples/Wang2004/150x70
 
-Then move to the folder
+Then change your working directory to the example folder
 
 > cd examples/Wang2004/150x70
 
