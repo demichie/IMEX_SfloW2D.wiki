@@ -4,9 +4,7 @@ Simulation example of an avalanche of finite granular mass sliding down an incli
 
 Please note that we do not use the same rheological model as in the original paper of the example.
 
-This example can be found in the folder _examples/Wang2004_ with different number of cells
-
-In _examples/Wang2004/150x70/_ a grid of 150x70 cells with a cell size of 0.2 is used. 
+This example can be found in the folder _examples/Wang2004_ with different number of cells. In _examples/Wang2004/150x70/_ a grid of 150x70 cells with a cell size of 0.2 is used. 
 
 To run the examples, if you have already compiled the code, copy or link the executable from the folder bin to the folder where you have the files, for example:
 
