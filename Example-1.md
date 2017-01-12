@@ -11,7 +11,7 @@ The gravitational constant is <img src="https://cdn.rawgit.com/wiki/demichie/IME
 The exact solution consists of a left-going rarefaction wave and a
 right-going shock-wave.
 
-To run the examples, if you have already compiled the code, copy or link the executable from the folder bin to the folder where you have the files, for example:
+To run the example, if you have already compiled the code, copy or link the executable from the folder bin to the folder where you have the files, for example:
 
 > cp bin/IMEX_SfloW2d examples/Riemann1D/400x1
 
