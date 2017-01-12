@@ -1,6 +1,3 @@
----
----
-
 This example is 1D test for a Riemann problem with a discontinuous
 topography, as presented in Andrianov, 2004<sup>[1](#myfootnote1)</sup> and Kurganov and Petrova
 2007<sup>[2](#myfootnote2)</sup>.
