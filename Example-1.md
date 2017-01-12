@@ -1,26 +1,36 @@
-The initial conditions and the topography of this tutorial are the same as in Example 4.1 from  Wang et al., 2004<sup>[1](#myfootnote1)</sup>.
+---
+---
 
-Simulation example of an avalanche of finite granular mass sliding down an inclined plane and merging continuously into a horizontal plane is presented. A hemispherical shell holding the material together is suddenly released so that the bulk material commences to slide on an inclined flat plane at 35° into a horizontal run-out plane connected by a smooth transition.
+This example is 1D test for a Riemann problem with a discontinuous
+topography, as presented in Andrianov, 2004<sup>[1](#myfootnote1)</sup> and Kurganov and Petrova
+2007<sup>[2](#myfootnote2)</sup>.
 
-Please note that we do not use the same rheological model as in the original paper of the example.
+The domain is the interval <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/21ad730ee7df0b97abd700cb0f8426e6.svg?invert_in_darkmode" align=middle width=33.19899pt height=23.88969pt/> and bottom topography <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/61e84f854bc6258d4108d08d4c4a0852.svg?invert_in_darkmode" align=middle width=13.6158pt height=21.69783pt/> is the step
+function <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/d775b1291eb3d3eb474b46266e964855.svg?invert_in_darkmode" align=middle width=172.2666pt height=39.45249pt/></p>
 
-This example can be found in the folder _examples/Wang2004_ with different number of cells. In _examples/Wang2004/150x70/_ a grid of 150x70 cells with a cell size of 0.2 is used. 
+The gravitational constant is <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/a50578a53a0212da3666e5b5f3218e98.svg?invert_in_darkmode" align=middle width=38.88951pt height=20.41941pt/> and the initial data are:
+<p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/0a525a5cfa32c26911b4f7553fd05226.svg?invert_in_darkmode" align=middle width=356.86035pt height=39.45249pt/></p>
+
+The exact solution consists of a left-going rarefaction wave and a
+right-going shock-wave.
 
 To run the examples, if you have already compiled the code, copy or link the executable from the folder bin to the folder where you have the files, for example:
 
-> cp bin/IMEX_SfloW2d examples/Wang2004/150x70
+> cp bin/IMEX_SfloW2d examples/Riemann1D/400x1
 
 Then change your working directory to the example folder
 
-> cd examples/Wang2004/150x70
+> cd examples/Riemann1D/400x1
 
 And finally launch the executable
 
 > ./IMEX_SfloW2d
 
+The output of the simulation is plotted in the next figure. The topography and the height of the flow are shown on the left and the velocity on the right. The solution is plotted at t=0s (top), t=0.1s (middle) and at t=0.2s (bottom).
 
-The output of the simulation is plotted in the next figure. The evolution of the flow over the synthetic topography (left) and the contour lines of the thickness (right) are shown at the initial time, after 5 seconds, after 10 seconds and after 30 seconds.
+![1D Riemann from K&P, 2007](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/riemann.png)
 
-![2D Example from Wang et al., 2004](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/wang2004.png)
 
-<a name="myfootnote1"><sup>1</sup></a>: Wang, Y., K. Hutter and S. P. Pudasaini, _The Savage-Hutter theory: A system of partial differential equations for avalanche flows of snow, debris, and mud_, ZAMM · Z. Angew. Math. Mech. 84, No. 8, 507 – 527 / DOI 10.1002/zamm.200310123, 2004. 
+<a name="myfootnote1"><sup>1</sup></a>: Andiranov, N. _testing numerical schemes for the shallow water equations_, preprint available at http://www.ian.math.uni-magdeburg.de/home/andrianov/CONSTRUCT/testing.ps.gz, 2004
+
+<a name="myfootnote2"><sup>2</sup></a>: Kurganov, A. & Petrova, G. _A second-order well-balanced positivity preserving central-upwind scheme for the Saint-Venant system_, Communications in Mathematical Sciences, International Press of Boston, 2007, 5, 133-160
