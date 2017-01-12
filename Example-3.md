@@ -2,8 +2,8 @@
 ---
 
 This example is 1D test for a Riemann problem with a discontinuous
-topography, as presented in Andrianov (2004) and Kurganov and Petrova
-(2007).
+topography, as presented in Andrianov, 2004<sup>[1](#myfootnote1)</sup> and Kurganov and Petrova
+2007<sup>[2](#myfootnote2)</sup>.
 
 The domain is the interval <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/21ad730ee7df0b97abd700cb0f8426e6.svg?invert_in_darkmode" align=middle width=33.19899pt height=23.88969pt/> and bottom topography <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/61e84f854bc6258d4108d08d4c4a0852.svg?invert_in_darkmode" align=middle width=13.6158pt height=21.69783pt/> is the step
 function <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/d775b1291eb3d3eb474b46266e964855.svg?invert_in_darkmode" align=middle width=172.2666pt height=39.45249pt/></p>
@@ -29,3 +29,8 @@ And finally launch the executable
 The output of the simulation is plotted in the next figure. The topography and the height of the flow are shown on the left and the velocity on the right. The solution is plotted at t=0s (top), t=0.1s (middle) and at t=0.2s (bottom).
 
 ![1D Riemann from K&P, 2007](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/riemann.png)
+
+
+<a name="myfootnote1"><sup>1</sup></a>: Andiranov, N. _testing numerical schemes for the shallow water equations_, preprint available at http://www.ian.math.uni-magdeburg.de/home/andrianov/CONSTRUCT/testing.ps.gz, 2004
+
+<a name="myfootnote2"><sup>2</sup></a>: Kurganov, A. & Petrova, G. _A second-order well-balanced positivity preserving central-upwind scheme for the Saint-Venant system_, Communications in Mathematical Sciences, International Press of Boston, 2007, 5, 133-160
