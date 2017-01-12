@@ -13,3 +13,19 @@ The gravitational constant is <img src="https://cdn.rawgit.com/wiki/demichie/IME
 
 The exact solution consists of a left-going rarefaction wave and a
 right-going shock-wave.
+
+To run the examples, if you have already compiled the code, copy or link the executable from the folder bin to the folder where you have the files, for example:
+
+> cp bin/IMEX_SfloW2d examples/Riemann1D/400x1
+
+Then change your working directory to the example folder
+
+> cd examples/Riemann1D/400x1
+
+And finally launch the executable
+
+> ./IMEX_SfloW2d
+
+The output of the simulation is plotted in the next figure. The topography and the height of the flow are shown on the left and the velocity on the right. The solution is plotted at t=0s (top), t=0.1s (middle) and at t=0.2s (bottom).
+
+![1D Riemann from K&P, 2007](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/riemann.png)
