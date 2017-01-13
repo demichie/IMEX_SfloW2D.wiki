@@ -21,7 +21,7 @@ Then change your working directory to the example folder
 
 And finally launch the executable
 
-> ./IMEX_SfloW2d
+> ./IMEX_SfloW2D
 
 The output of the simulation is plotted in the next figure. The topography and the height of the flow are shown on the left and the velocity on the right. The solution is plotted at t=0s (top), t=0.1s (middle) and at t=0.2s (bottom).
 
