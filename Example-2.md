@@ -18,7 +18,7 @@ Then change your working directory to the example folder
 
 And finally launch the executable
 
-> ./IMEX_SfloW2d
+> ./IMEX_SfloW2D
 
 The output of the simulation is plotted in the next figure. The height of the flow h is shown at the initial time (top left), after 1 second (top right), after 2 seconds (bottom left) and after 4 seconds (bottom right).
 
