@@ -16,7 +16,7 @@ Then change your working directory to the example folder
 
 And finally launch the executable
 
-> ./IMEX_SfloW2d
+> ./IMEX_SfloW2D
 
 
 The output of the simulation is plotted in the next figure. The evolution of the flow over the synthetic topography (left) and the contour lines of the thickness (right) are shown at the initial time, after 5 seconds, after 10 seconds and after 30 seconds.
