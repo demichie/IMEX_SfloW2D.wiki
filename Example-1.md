@@ -1,6 +1,6 @@
 This example is 1D test for a Riemann problem with a discontinuous
 topography, as presented in Andrianov, 2004<sup>[1](#myfootnote1)</sup> and Kurganov and Petrova
-2007<sup>[2](#myfootnote2)</sup>.
+2007<sup>[2](#myfootnote2)</sup>. No friction terms are considered in this example.
 
 The domain is the interval <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/21ad730ee7df0b97abd700cb0f8426e6.svg?invert_in_darkmode" align=middle width=33.19899pt height=23.88969pt/> and bottom topography <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/61e84f854bc6258d4108d08d4c4a0852.svg?invert_in_darkmode" align=middle width=13.6158pt height=21.69783pt/> is the step
 function <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/d775b1291eb3d3eb474b46266e964855.svg?invert_in_darkmode" align=middle width=172.2666pt height=39.45249pt/></p>
