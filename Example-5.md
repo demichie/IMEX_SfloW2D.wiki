@@ -1,8 +1,7 @@
 This example is 1D test for the Voellmy-Salm rheology. A pile of
 material is released on a constant slope topography.
 
-The domain is the interval <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/4b81b0a52f7a908197b2afccb59ff48c.svg?invert_in_darkmode" align=middle width=49.14129pt height=24.56553pt/> and the topography <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/61e84f854bc6258d4108d08d4c4a0852.svg?invert_in_darkmode" align=middle width=13.6158pt height=21.69783pt/> and the
-center of the pile coincides with the center of the domain.
+The domain is the interval <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/4b81b0a52f7a908197b2afccb59ff48c.svg?invert_in_darkmode" align=middle width=49.14129pt height=24.56553pt/> and the center of the pile coincides with the center of the domain.
 
 The gravitational constant is <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/85ae89941892c9f7f2645c9e8551caf7.svg?invert_in_darkmode" align=middle width=59.385645pt height=21.10812pt/> and the parameter of the
 Voellmy-Salm rheology are <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/ae8f5860f5bb64e6e44a98518bd733d8.svg?invert_in_darkmode" align=middle width=151.73532pt height=14.55729pt/></p>
