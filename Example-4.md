@@ -26,7 +26,7 @@ Usage example of the script:
 
 ./create\_example4.py 150 phys 2
 
-![2D Example from Wang et al., 2004](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example4_0.png)
+![2D Example from Wang et al., 2004](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example4_0.svg)
 
 
 Once the input file (IMEX\_SfloW2D.inp) is created create a simbolic
