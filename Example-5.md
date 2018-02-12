@@ -56,4 +56,4 @@ provided. This script plot the topography and animate the flow over it.
 The interval between frames in milliseconds has to be given as input.
 Usage example:
 
-> ./plot\_animated.py example5 100
+> ./plot\_animated.py example5 10
