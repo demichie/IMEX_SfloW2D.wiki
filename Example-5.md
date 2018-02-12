@@ -1,6 +1,3 @@
----
-...
-
 This example is 1D test for the Voellmy-Salm rheology. A pile of
 material is released on a constant slope topography.
 
