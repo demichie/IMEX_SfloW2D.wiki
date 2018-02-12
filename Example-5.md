@@ -6,9 +6,9 @@ The domain is the interval <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_S
 The gravitational constant is <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/85ae89941892c9f7f2645c9e8551caf7.svg?invert_in_darkmode" align=middle width=59.385645pt height=21.10812pt/> and the values of the parameters of the
 Voellmy-Salm rheology model are <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/ae8f5860f5bb64e6e44a98518bd733d8.svg?invert_in_darkmode" align=middle width=151.73532pt height=14.55729pt/></p>
 
-A Python script is provided to create the input file for this example.
+A Python script (create_example5.py) is provided to create the input file for this example.
 
-Please provide five arguments:
+Please provide the following five arguments to the script:
 
 1\) Number of cells
 
@@ -23,6 +23,8 @@ Please provide five arguments:
 Usage example of the script:
 
 > ./create\_example5.py 400 13 20 phys 4
+
+This will create an input file for a run with 400 cells, a topography with a constant slope of 13° and an initial pile of material with a relative slope (with respect to the topography) of 20°. The reconstruction technique with limiters is applied to the physical variables and an IMEX 4-steps Runge-Kutta is adopted.
 
 ![Initial solution for 1D Voellmy-Salm problem](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example5_0.svg)
 
