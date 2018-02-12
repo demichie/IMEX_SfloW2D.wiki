@@ -7,8 +7,7 @@ so that the bulk material commences to slide on an inclined flat plane
 at 35° into a horizontal run-out plane connected by a smooth transition.
 
 Please note that we do not use the same rheological model as in the
-original paper of the example, but a Voellmy-Salm rhology with mu=0.3
-and xi=300.
+original paper of the example, but a Voellmy-Salm rhology with <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/ae8f5860f5bb64e6e44a98518bd733d8.svg?invert_in_darkmode" align=middle width=151.73532pt height=14.55729pt/></p>
 
 A Python script is provided to create the input file for this example.
 Please provide three arguments:
