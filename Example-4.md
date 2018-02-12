@@ -1,4 +1,4 @@
-Simulation example of an avalanche of finite granular mass sliding down
+2D simulation example of an avalanche of finite granular mass sliding down
 an inclined plane and merging continuously into a horizontal plane is
 presented. The initial conditions and the topography of this tutorial
 are the same as in Example 4.1 from Wang et al., 2004 \[1\]. A
