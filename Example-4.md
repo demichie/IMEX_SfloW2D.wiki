@@ -36,7 +36,7 @@ Finally, launch the solver:
 
 A Python script to plot the results is provided.
 
-> ./plot\_p_\2d.py example4\_0075.p_\2d
+> ./plot_p_2d.py example4_0075.p_2d
 
 ![2D Example from Wang et al., 2004](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example4_1.svg)
 
