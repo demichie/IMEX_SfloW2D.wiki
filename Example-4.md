@@ -43,6 +43,9 @@ can choose the output to plot. Usage example:
 
 ./plot\_asc.py example4\_0100.asc
 
+![2D Example from Wang et al., 2004](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example4_1.svg)(https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example4_2.svg)
+
+
 A Python script to create an animation of the simulation is also
 provided. This script plot the topography and animate the flow over it.
 An animated gif is saved by the script. The script requires two
