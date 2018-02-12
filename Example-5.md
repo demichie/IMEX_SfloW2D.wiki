@@ -57,3 +57,5 @@ The interval between frames in milliseconds has to be given as input.
 Usage example:
 
 > ./plot\_animated.py example5 10
+
+<video src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/videos/example5.mp4" width="320" height="200" controls preload></video>
