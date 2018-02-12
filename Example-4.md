@@ -21,7 +21,7 @@ Please provide three arguments:
 
 Usage example of the script:
 
-./create\_example4.py 150 phys 2
+> ./create\_example4.py 150 phys 2
 
 ![2D Example from Wang et al., 2004](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example4_0.svg)
 
@@ -29,16 +29,16 @@ Usage example of the script:
 Once the input file (IMEX\_SfloW2D.inp) is created create a simbolic
 link of the executable in this folder:
 
-ln -s ../../bin/IMEX\_SfloW2D .
+> ln -s ../../bin/IMEX\_SfloW2D .
 
 Finally, launch the solver:
 
-./IMEX\_SfloW2D
+> ./IMEX\_SfloW2D
 
 A Python script to plot the results is provided. With this script you
 can choose the output to plot. Usage example:
 
-./plot\_asc.py example4\_0075.asc
+> ./plot\_asc.py example4\_0075.asc
 
 ![2D Example from Wang et al., 2004](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example4_1.svg)
 
@@ -50,5 +50,5 @@ animated gif in seconds
 
 Usage example:
 
-./animate\_asc.py example4 10
+> ./animate\_asc.py example4 10
 
