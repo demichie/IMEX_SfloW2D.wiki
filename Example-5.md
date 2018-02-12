@@ -26,30 +26,30 @@ Please provide five arguments:
 
 Usage example of the script:
 
-./create\_example5.py 400 13 20 phys 4
+> ./create\_example5.py 400 13 20 phys 4
 
 Once the input file (IMEX\_SfloW2D.inp) is created create a simbolic
 link of the executable in this folder:
 
-ln -s ../../../bin/IMEX\_SfloW2D .
+> ln -s ../../../bin/IMEX\_SfloW2D .
 
 Finally, launch the solver:
 
-./IMEX\_SfloW2D
+> ./IMEX\_SfloW2D
 
 A Python script to plot the results is provided. With this script you
 can choose the output and the variable to plot <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/3308a51353ffe7f2e990c7338c5d1eb0.svg?invert_in_darkmode" align=middle width=105.161265pt height=24.56553pt/> Usage
 example:
 
-./plot\_phys.py example5\_0040.p\_2d B hB
+> ./plot\_phys.py example5\_0040.p\_2d B hB
 
 It is possible to plot the velocity u to check if the flow stops
 
-./plot\_phys.py example5\_0040.p\_2d u
+> ./plot\_phys.py example5\_0040.p\_2d u
 
 A Python script to create an animation (mp4) of the simulation is also
 provided. This script plot the topography and animate the flow over it.
 The interval between frames in milliseconds has to be given as input.
 Usage example:
 
-./plot\_animated.py example5 100
+> ./plot\_animated.py example5 100
