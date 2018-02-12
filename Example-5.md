@@ -25,6 +25,9 @@ Usage example of the script:
 
 > ./create\_example5.py 400 13 20 phys 4
 
+![Initial solution for 1D Voellmy-Salm problem](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example5_0.svg)
+
+
 Once the input file (IMEX\_SfloW2D.inp) is created create a simbolic
 link of the executable in this folder:
 
