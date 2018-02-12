@@ -1,8 +1,9 @@
 2D simulation example of an avalanche of finite granular mass sliding down
 an inclined plane and merging continuously into a horizontal plane is
 presented. The initial conditions and the topography of this tutorial
-are the same as in Example 4.1 from Wang et al., 2004 \[1\]. A
-hemispherical shell holding the material together is suddenly released
+are the same as in Example 4.1 from Wang et al., 2004<sup>[1](#myfootnote1)</sup>. 
+
+A hemispherical shell holding the material together is suddenly released
 so that the bulk material commences to slide on an inclined flat plane
 at 35° into a horizontal run-out plane connected by a smooth transition.
 
@@ -50,3 +51,5 @@ Usage example:
 
 > ./animate\_asc.py example4 10
 
+
+<a name="myfootnote1"><sup>1</sup></a>: Wang, Y., K. Hutter and S. P. Pudasaini, _The Savage-Hutter theory: A system of partial differential equations for avalanche flows of snow, debris, and mud_, ZAMM · Z. Angew. Math. Mech. 84, No. 8, 507 – 527 / DOI 10.1002/zamm.200310123, 2004. 
