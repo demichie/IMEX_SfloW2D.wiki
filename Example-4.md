@@ -51,6 +51,6 @@ Usage example:
 
 > ./animate\_asc.py example4 10
 
-[[https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example4.gif|alt=octocat]]
+(https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example4.gif)
 
 <a name="myfootnote1"><sup>1</sup></a>: Wang, Y., K. Hutter and S. P. Pudasaini, _The Savage-Hutter theory: A system of partial differential equations for avalanche flows of snow, debris, and mud_, ZAMM · Z. Angew. Math. Mech. 84, No. 8, 507 – 527 / DOI 10.1002/zamm.200310123, 2004. 
