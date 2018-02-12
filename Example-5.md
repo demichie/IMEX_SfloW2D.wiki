@@ -43,9 +43,13 @@ example:
 
 > ./plot\_phys.py example5\_0040.p\_2d B hB
 
+![Final solution for 1D Voellmy-Salm problem](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example5_1.svg)
+
 It is possible to plot the velocity u to check if the flow stops
 
 > ./plot\_phys.py example5\_0040.p\_2d u
+
+![Final velocity for 1D Voellmy-Salm problem](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example5_2.svg)
 
 A Python script to create an animation (mp4) of the simulation is also
 provided. This script plot the topography and animate the flow over it.
