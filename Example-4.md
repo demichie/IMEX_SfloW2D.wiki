@@ -49,3 +49,5 @@ animated gif in seconds
 Usage example:
 
 ./animate\_asc.py example4 10
+
+![2D Example from Wang et al., 2004](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example4.gif)
