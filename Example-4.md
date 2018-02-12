@@ -34,8 +34,7 @@ Finally, launch the solver:
 
 > ./IMEX\_SfloW2D
 
-A Python script to plot the results is provided. With this script you
-can choose the output to plot. Usage example:
+A Python script to plot the results is provided.
 
 > ./plot\_asc.py example4\_0075.asc
 
