@@ -5,7 +5,7 @@ ellipsoidal shape oriented towards the local maximum slope and with a
 prescribed total volume. The initial avalanche volume is defined by the
 difference between the original and the modified topography.
 
-![Etna simluation example](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example6_0.png)
+![Etna initial condition](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example6_0.png)
 
 
 The avalanche rheological parameters (Voellmy-Salm model) for this
@@ -36,6 +36,9 @@ An additional Python script to plot the runout vs time is provided. The runout o
 Usage example:
 
 > ./plot_runout.py example6_runout.txt
+
+![Etna runout example](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example6_2.svg)
+
 
 A Python script to create an animation of the simulation is also
 provided. This script plots the topography and animates the flow over it.
