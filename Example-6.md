@@ -19,26 +19,26 @@ These values can be easily modified in the input file
 To run the simluation, first create a simbolic link of the executable in
 this folder:
 
-ln -s ../../bin/IMEX\_SfloW2D .
+> ln -s ../../bin/IMEX\_SfloW2D .
 
 Finally, launch the solver:
 
-./IMEX\_SfloW2D
+> ./IMEX\_SfloW2D
 
-A Python script to plot the results is provided. With this script you
+A Python script to plot the results is provided. With this script, you
 can choose the output to plot. Usage example:
 
-./plot\_p\_2d.py example6\_0010.p\_2d
+> ./plot\_p\_2d.py example6\_0010.p\_2d
 
 A Python script to create an animation of the simulation is also
-provided. This script plot the topography and animate the flow over it.
+provided. This script plots the topography and animate the flow over it.
 An animated gif is saved by the script. The script requires two
 argument: run name (as given in IMEX\_SfloW2D.inp) and duration of the
 animated gif in seconds
 
 Usage example:
 
-./animate\_asc.py example6 10
+> ./animate\_asc.py example6 10
 
 REFERENCES
 
