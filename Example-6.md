@@ -30,7 +30,7 @@ can choose the output to plot. Usage example:
 
 > ./plot\_p\_2d.py example6\_0022.p\_2d
 
-![Etna simluation example](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example6_1.svg)
+![Etna simluation example](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example6_1.png)
 
 An additional Python script to plot the runout vs time is provided. The runout output file is written when the input flag _OUTPUT_RUNOUT_FLAG_ is set to _.TRUE._ 
 Usage example:
