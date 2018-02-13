@@ -23,6 +23,9 @@ Usage example of the script:
 
 > ./create_example3.py 400 phys 3
 
+![1D Riemann from K&P, 2007](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example3_0.svg)
+
+
 Once the input file (IMEX_SfloW2D.inp) is created create a simbolic link of the executable 
 in this folder:
 
@@ -37,11 +40,12 @@ Usage example:
 
 > ./plot_phys.py example3_0400.p_2d B hB
 
+![1D Riemann from K&P, 2007](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example3_1.svg)
+
 A Python script to create an animation (mp4,gif) of the simulation is also provided. This script plots the topography and animate the flow over it. The duration of the animation in seconds has to be given as input.
 Usage example:
 
 > ./plot_animated.py example3 100
-
 
 REFERENCES
 
