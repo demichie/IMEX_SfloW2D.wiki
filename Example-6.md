@@ -5,7 +5,7 @@ ellipsoidal shape oriented towards the local maximum slope and with a
 prescribed total volume. The initial avalanche volume is defined by the
 difference between the original and the modified topography.
 
-![Etna simluation example](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example6_0.svg)
+![Etna simluation example](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example6_0.png)
 
 
 The avalanche rheological parameters (Voellmy-Salm model) for this
