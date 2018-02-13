@@ -8,6 +8,9 @@ ellipsoidic shape oriented towards the local maximum slope and with a
 prescribed total volume. The initial avalanche volume is defined by the
 difference between the original and the modified topography.
 
+![Etna simluation example](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example6_0.svg)
+
+
 The avalanche rheological parameters (Voellmy-Salm model) for this
 example have been selected in ranges consistent with previous studies of
 geophysical granular avalanches (e.g., Bartelt et al., 1999<sup>[2](#myfootnote2)</sup>). In
@@ -28,7 +31,10 @@ Finally, launch the solver:
 A Python script to plot the results is provided. With this script, you
 can choose the output to plot. Usage example:
 
-> ./plot\_p\_2d.py example6\_0010.p\_2d
+> ./plot\_p\_2d.py example6\_0022.p\_2d
+
+![Etna simluation example](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example6_1.svg)
+
 
 A Python script to create an animation of the simulation is also
 provided. This script plots the topography and animate the flow over it.
@@ -39,6 +45,8 @@ animated gif in seconds
 Usage example:
 
 > ./animate\_asc.py example6 10
+
+![Output sample](https://github.com/demichie/IMEX_SfloW2D/blob/master/imgs/example6.gif)
 
 REFERENCES
 
