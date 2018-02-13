@@ -41,11 +41,13 @@ Three outputs of the simulation are plotted in the next figure. The topography a
 
 ![1D Riemann from K&P, 2007](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/riemann.png)
 
-A Python script to create an animation (mp4) of the simulation is also provided. This script plot the topography and animate the flow over it. The interval between frames in milliseconds has to be given as input.
+A Python script to create an animation (mp4,gif) of the simulation is also provided. This script plots the topography and animate the flow over it. The duration of the animation in seconds has to be given as input.
 Usage example:
 
->> ./plot_animated.py example1 100
+> ./plot_animated.py example1 5
 
+
+![Output sample](https://github.com/demichie/IMEX_SfloW2D/blob/master/imgs/example5.gif)
 
 
 
