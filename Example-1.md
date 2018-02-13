@@ -11,21 +11,44 @@ The gravitational constant is <img src="https://cdn.rawgit.com/wiki/demichie/IME
 The exact solution consists of a left-going rarefaction wave and a
 right-going shock-wave.
 
-To run the example, if you have already compiled the code, copy or link the executable from the folder bin to the folder where you have the files, for example:
+A Python script (create_example1.py) is provided to create the input file for this example. Please provide to the script the following arguments:
 
-> cp bin/IMEX_SfloW2d examples/Riemann1D/400x1
+1) Number of cells
 
-Then change your working directory to the example folder
+2) Variables to reconstruct: "phys" or "cons"
 
-> cd examples/Riemann1D/400x1
+3) Steps of the RK scheme
 
-And finally launch the executable
+Usage example of the script:
+
+> ./create_example1.py 400 phys 3
+
+Once the input file (IMEX_SfloW2D.inp) is created create a simbolic link of the executable 
+in this folder:
+
+> ln -s ../../bin/IMEX_SfloW2D .
+
+Finally, launch the solver:
 
 > ./IMEX_SfloW2D
 
-The output of the simulation is plotted in the next figure. The topography and the height of the flow are shown on the left and the velocity on the right. The solution is plotted at t=0s (top), t=0.1s (middle) and at t=0.2s (bottom).
+A Python script to plot the results is provided. With this script you can choose the output and the variable to plot (h,hB,B,u,v)
+Usage example:
+
+> ./plot_phys.py example1_0020.p_2d B hB
+
+Three outputs of the simulation are plotted in the next figure. The topography and the height of the flow are shown on the left and the velocity on the right. The solution is plotted at t=0s (top), t=0.1s (middle) and at t=0.2s (bottom).
 
 ![1D Riemann from K&P, 2007](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/riemann.png)
+
+A Python script to create an animation (mp4,gif) of the simulation is also provided. This script plots the topography and animate the flow over it. The duration of the animation in seconds has to be given as input.
+Usage example:
+
+> ./plot_animated.py example1 5
+
+
+![Output sample](https://github.com/demichie/IMEX_SfloW2D/blob/master/imgs/example1.gif)
+
 
 
 <a name="myfootnote1"><sup>1</sup></a>: Andiranov, N. _testing numerical schemes for the shallow water equations_, preprint available at http://www.ian.math.uni-magdeburg.de/home/andrianov/CONSTRUCT/testing.ps.gz, 2004
