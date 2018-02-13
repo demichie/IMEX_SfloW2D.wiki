@@ -39,6 +39,7 @@ Usage example:
 
 > ./plot_animated.py example2 100
 
+![Output sample](https://github.com/demichie/IMEX_SfloW2D/blob/master/imgs/example2.gif)
 
 REFERENCES
 
