@@ -47,7 +47,7 @@ Usage example:
 > ./plot_animated.py example1 5
 
 
-![Output sample](https://github.com/demichie/IMEX_SfloW2D/blob/master/imgs/example5.gif)
+![Output sample](https://github.com/demichie/IMEX_SfloW2D/blob/master/imgs/example1.gif)
 
 
 
