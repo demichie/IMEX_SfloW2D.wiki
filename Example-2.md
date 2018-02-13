@@ -37,7 +37,7 @@ Usage example:
 A Python script to create an animation (mp4,gif) of the simulation is also provided. This script plots the topography and animate the flow over it. The duration of the animation in seconds has to be given as input.
 Usage example:
 
-> ./plot_animated.py example2 100
+> ./plot_animated.py example2 5
 
 ![Output sample](https://github.com/demichie/IMEX_SfloW2D/blob/master/imgs/example2.gif)
 
