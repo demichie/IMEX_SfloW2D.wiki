@@ -1,10 +1,7 @@
----
-...
-
-Simulation of pyroclastic avalnche performed over the 2014 Digital
+Simulation of pyroclastic avalanche performed over the 2014 Digital
 Elevation Model of Mount Etna (De Beni et al., 2015<sup>[1](#myfootnote1)</sup>). The original
-topography has been modifiedby excavating a detaching volume with an
-ellipsoidic shape oriented towards the local maximum slope and with a
+topography has been modified by excavating a detaching volume with an
+ellipsoidal shape oriented towards the local maximum slope and with a
 prescribed total volume. The initial avalanche volume is defined by the
 difference between the original and the modified topography.
 
@@ -19,7 +16,7 @@ particular: <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IME
 These values can be easily modified in the input file
 (IMEX\_SloW2D.inp).
 
-To run the simluation, first create a simbolic link of the executable in
+To run the simulation, first create a symbolic link of the executable in
 this folder:
 
 > ln -s ../../bin/IMEX\_SfloW2D .
@@ -35,9 +32,13 @@ can choose the output to plot. Usage example:
 
 ![Etna simluation example](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example6_1.svg)
 
+An additional Python script to plot the runout vs time is provided. The runout output file is written when the input flag _OUTPUT_RUNOUT_FLAG_ is set to _.TRUE._ 
+Usage example:
+
+> ./plt_runout.py example6_runout.txt
 
 A Python script to create an animation of the simulation is also
-provided. This script plots the topography and animate the flow over it.
+provided. This script plots the topography and animates the flow over it.
 An animated gif is saved by the script. The script requires two
 argument: run name (as given in IMEX\_SfloW2D.inp) and duration of the
 animated gif in seconds
