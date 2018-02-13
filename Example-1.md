@@ -35,7 +35,7 @@ Finally, launch the solver:
 A Python script to plot the results is provided. With this script you can choose the output and the variable to plot (h,hB,B,u,v)
 Usage example:
 
->> ./plot_phys.py example1_0020.p_2d B hB
+> ./plot_phys.py example1_0020.p_2d B hB
 
 Three outputs of the simulation are plotted in the next figure. The topography and the height of the flow are shown on the left and the velocity on the right. The solution is plotted at t=0s (top), t=0.1s (middle) and at t=0.2s (bottom).
 
