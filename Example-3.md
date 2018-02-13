@@ -10,8 +10,8 @@ coefficient is <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/
 
 Presence of friction guarantees uniqueness of the steady-state solution.
 
-A Python script is provided to create the input file for this example. 
-Please provide three arguments:
+A Python script (create_Example3.py) is provided to create the input file for this example. 
+Please provide the script with the following three arguments:
 
 1) Number of cells
 
