@@ -35,7 +35,7 @@ can choose the output to plot. Usage example:
 An additional Python script to plot the runout vs time is provided. The runout output file is written when the input flag _OUTPUT_RUNOUT_FLAG_ is set to _.TRUE._ 
 Usage example:
 
-> ./plt_runout.py example6_runout.txt
+> ./plot_runout.py example6_runout.txt
 
 A Python script to create an animation of the simulation is also
 provided. This script plots the topography and animates the flow over it.
