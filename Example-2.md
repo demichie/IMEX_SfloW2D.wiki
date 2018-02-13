@@ -32,7 +32,9 @@ Finally, launch the solver:
 A Python script to plot the results is provided. With this script you can choose the output and the variable to plot (h,hB,B,u,v)
 Usage example:
 
-> ./plot_phys.py example2_0015.p_2d B hB
+> ./plot_phys.py example2_0030.p_2d B hB
+
+![Solution for 1D problem](https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/imgs/example2_1.svg)
 
 A Python script to create an animation (mp4,gif) of the simulation is also provided. This script plots the topography and animate the flow over it. The duration of the animation in seconds has to be given as input.
 Usage example:
