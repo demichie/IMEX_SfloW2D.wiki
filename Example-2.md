@@ -1,4 +1,4 @@
-This example is a 1D test for a Riemann problem with a discontinuous topography, as presented in Example 4 - composite wave and discontinuous bottom - from Kurganov and Petrova 2007 \[1\].
+This example is a 1D test for a Riemann problem with a discontinuous topography, as presented in Example 4 - composite wave and discontinuous bottom - from Kurganov and Petrova 2007<sup>[1](#myfootnote1)</sup>.
 
 Th bottom topography <img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/61e84f854bc6258d4108d08d4c4a0852.svg?invert_in_darkmode" align=middle width=13.6158pt height=21.69783pt/> is the step function:
 
@@ -45,5 +45,4 @@ Usage example:
 
 REFERENCES
 
-[1] Kurganov, A. & Petrova, G. A second-order well-balanced positivity preserving central-upwind scheme for the Saint-Venant system, Communications in Mathematical Sciences, International Press of Boston, 2007, 5, 133-160
-
+<a name="myfootnote1"><sup>1</sup></a>: Kurganov, A. & Petrova, G. _A second-order well-balanced positivity preserving central-upwind scheme for the Saint-Venant system_, Communications in Mathematical Sciences, International Press of Boston, 2007, 5, 133-160
