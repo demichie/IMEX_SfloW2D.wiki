@@ -2,7 +2,7 @@
 ...
 
 Simulation of pyroclastic avalnche performed over the 2014 Digital
-Elevation Model of Mount Etna (De Beni et al., 2015). The original
+Elevation Model of Mount Etna (De Beni et al., 2015<sup>[1](#myfootnote1)</sup>). The original
 topography has been modifiedby excavating a detaching volume with an
 ellipsoidic shape oriented towards the local maximum slope and with a
 prescribed total volume. The initial avalanche volume is defined by the
@@ -10,7 +10,7 @@ difference between the original and the modified topography.
 
 The avalanche rheological parameters (Voellmy-Salm model) for this
 example have been selected in ranges consistent with previous studies of
-geophysical granular avalanches (e.g., Bartelt et al., 1999). In
+geophysical granular avalanches (e.g., Bartelt et al., 1999<sup>[2](#myfootnote2)</sup>). In
 particular: <p align="center"><img src="https://cdn.rawgit.com/wiki/demichie/IMEX_SfloW2D/svgs/1fa940d09fa1fc987b7a281376afc8d8.svg?invert_in_darkmode" align=middle width=151.73532pt height=14.55729pt/></p>
 
 These values can be easily modified in the input file
@@ -42,13 +42,13 @@ Usage example:
 
 REFERENCES
 
-De Beni, E., Behncke, B., Branca, S., Nicolosi, I., Carluccio, R.,
+<a name="myfootnote1"><sup>1</sup></a>: De Beni, E., Behncke, B., Branca, S., Nicolosi, I., Carluccio, R.,
 D’Ajello Caracciolo, F., and Chiappini, M.: The continuing story of
 Etna’s New Southeast Crater (2012–2014): Evolution and volume
 calculations based on field surveys and aerophotogrammetry, 303 (2015),
 175–186, 2015.
 
-Bartelt, P., Salm, L. B., and Gruberl, U.: Calculating dense-snow
+<a name="myfootnote2"><sup>2</sup></a>: Bartelt, P., Salm, L. B., and Gruberl, U.: Calculating dense-snow
 avalanche runout using a Voellmyfluid model with active/passive
 longitudinal straining, Journal of Glaciology, 45, 242–254,
 https://doi.org/10.3189/002214399793377301, 1999.
